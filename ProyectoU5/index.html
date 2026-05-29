@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Proyecto 3D WEBGL</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      background: black;
+    }
+
+#info {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+
+  width: 220px;
+
+  background: rgba(0,0,0,0.70);
+
+  color: white;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  z-index: 10;
+}
+
+#info h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #4fc3f7;
+}
+
+#info p {
+  margin: 4px 0;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.titulo {
+  color: #ff0000;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+    #info h2 {
+      margin-top: 0;
+      color: #00ffff;
+    }
+
+    #info p {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .titulo {
+      color: #ff50f6;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div id="info">
+
+    <h2>CONTROLES</h2>
+
+    <p><b>mouse:</b> mover camara</p>
+    <p><b>click izq:</b> rotar vista</p>
+    <p><b>scroll:</b> zoom</p>
+    <p class="titulo">
+      Castro Cardenas Hector Ariel
+    </p>
+
+    <p>28/05/2026</p>
+
+  </div>
+
+  <script src="libs/p5.min.js"></script>
+  <script src="js/sketch.js"></script>
+
+</body>
+
+</html>
